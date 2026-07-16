@@ -38,7 +38,17 @@
   /* hero */
   header.hero{background:radial-gradient(ellipse at 50% 20%,#22467f,#14294f 80%);color:#f4ecd6;
     text-align:center;padding:4.5rem 1.4rem 4rem}
-  header.hero .crest{font-size:3rem;color:var(--gold2);margin-bottom:.4rem}
+  header.hero .crest img{height:180px;width:auto;margin-bottom:.9rem;filter:drop-shadow(0 4px 14px rgba(0,0,0,.45))}
+  nav.site{background:var(--az);padding:.7rem 1.4rem;text-align:center}
+  nav.site a{color:#f4ecd6;text-decoration:none;margin:0 .9rem;font-size:.95rem;letter-spacing:.05em}
+  nav.site a:hover{color:var(--gold2)}
+  nav.site a[aria-current]{color:var(--gold2);border-bottom:1px solid var(--gold2)}
+  .books{display:flex;gap:1.4rem;flex-wrap:wrap;margin:1.2rem 0}
+  .book{flex:1 1 260px;background:var(--parch);border:1px solid var(--line);border-radius:6px;padding:1.2rem 1.3rem}
+  .book h3{font-size:1.15rem;margin-bottom:.3rem}
+  .book p{font-size:.92rem;color:var(--soft)}
+  .book a.dl{display:inline-block;margin-top:.5rem;font-size:.95rem}
+  .more{font-size:.95rem}
   header.hero h1{color:#f4ecd6;font-size:clamp(2.4rem,7vw,3.6rem);letter-spacing:.02em}
   header.hero .sub{font-style:italic;color:#cdd8ea;margin-top:.6rem;font-size:1.15rem}
   header.hero .rule{width:5rem;height:2px;background:var(--gold);margin:1.4rem auto}
@@ -72,8 +82,16 @@
 </head>
 <body>
 
+<nav class="site">
+  <a href="index.html" aria-current="page">Home</a>
+  <a href="tree.html">Family Tree</a>
+  <a href="gallery.html">Gallery</a>
+  <a href="#books">The Books</a>
+  <a href="#connect">Contact</a>
+</nav>
+
 <header class="hero">
-  <div class="crest">&#9670;</div>
+  <div class="crest"><a href="gallery.html#crest"><img src="assets/crest.png" alt="The Tener family crest: an azure shield with a gold chevron between three escallop shells, crested by a demi-greyhound" width="800" height="931"></a></div>
   <p class="tag">Since County Tyrone, Ireland</p>
   <h1>The Tener Family</h1>
   <p class="sub">An Ulster-Irish family who crossed the Atlantic — and scattered across the world.</p>
@@ -92,13 +110,14 @@
       <span>Co. Tyrone, Ireland</span><span>Pittsburgh, PA</span><span>Bedford, PA</span>
       <span>California</span><span>Arizona</span><span>Florida</span><span>Ontario, Canada</span><span>Australia</span>
     </div>
+    <p class="more">&#9670; Follow the whole line, generation by generation, on the <a href="tree.html">family tree</a> &mdash; or put faces to the names in the <a href="gallery.html">gallery</a>.</p>
   </section>
 
   <section>
     <p class="eyebrow">Notable Teners</p>
     <h2>A governor, a poet, and a wide diaspora</h2>
     <ul class="people">
-      <li><b>Governor John Kinley Tener (1863&ndash;1946)</b> — born in County Tyrone; a major-league baseball pitcher, President of baseball's National League, a member of Congress, and <b>Governor of Pennsylvania</b> (1911&ndash;1915).</li>
+      <li><b><a href="tree.html#gov-john-k">Governor John Kinley Tener (1863&ndash;1946)</a></b> — born in County Tyrone; a major-league baseball pitcher, President of baseball's National League, a member of Congress, and <b>Governor of Pennsylvania</b> (1911&ndash;1915). <a href="gallery.html#gov-portrait">Photographs in the gallery.</a></li>
       <li><b>Frances Milne (1846&ndash;1910)</b> — a Tener daughter who became a published poet and reformer in California, and the first librarian of San Luis Obispo.</li>
       <li><b>The Pittsburgh Teners</b> — who rose from the mills into engineering, industry, and banking within a single generation.</li>
     </ul>
@@ -108,10 +127,30 @@
     <p class="eyebrow">The 2026 Family-History Project</p>
     <h2>Testing the family's story against the record</h2>
     <p>In 1949 the family privately printed a proud history, <em>Tener: A History of the Family in France, Ireland and America</em>. In 2026 that book was laid against the primary record &mdash; parliamentary papers, land registers, the census of two nations, and surviving letters.</p>
-    <p>Most of it held. Some cherished stories turned out to be <em>more complicated</em> than the family knew &mdash; which, as any genealogist will tell you, is what makes a family history worth reading. The result is a corrected edition, a companion volume, and a growing, sourced family tree.</p>
+    <p>Most of it held. Some cherished stories turned out to be <em>more complicated</em> than the family knew &mdash; which, as any genealogist will tell you, is what makes a family history worth reading. The result is a corrected edition, a companion volume, and a growing, sourced <a href="tree.html">family tree</a>.</p>
   </section>
 
-  <section>
+  <section id="books">
+    <p class="eyebrow">Read the Books</p>
+    <h2>Two volumes, free to download</h2>
+    <div class="books">
+      <div class="book">
+        <h3>Tener: A History of the Family &mdash; Revised Edition (2026)</h3>
+        <p>The 1949 family history, re-set and corrected against the primary record, with the
+        original narrative preserved and annotated where the archives tell a fuller story.</p>
+        <a class="dl" href="books/Tener_Revised_Edition_2026.pdf">Download the Revised Edition (PDF, 0.3&nbsp;MB)</a>
+      </div>
+      <div class="book">
+        <h3>The Companion Volume (2026)</h3>
+        <p>What the 1949 book couldn't say: the parliamentary returns, the valuation registers,
+        the newspapers, and the two quiet years in Rutland &mdash; the family's story as the
+        documents tell it.</p>
+        <a class="dl" href="books/Tener_Companion_Volume_2026.pdf">Download the Companion Volume (PDF, 0.3&nbsp;MB)</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="connect">
     <div class="cta">
       <p class="eyebrow">Are You a Tener?</p>
       <h2>Connect with the family</h2>
@@ -126,6 +165,7 @@
   <div class="orn">&#9670; &#9670; &#9670;</div>
   <p>The Tener Family History &amp; Genealogy Project</p>
   <p>Teners of County Tyrone, Ireland &middot; Pittsburgh &middot; and the world</p>
+  <p><a href="tree.html">Family Tree</a> · <a href="gallery.html">Gallery</a> · <a href="#books">The Books</a></p>
 </footer>
 
 </body>
